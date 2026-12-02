@@ -1,8 +1,8 @@
 class Wt < Formula
   desc "Multi-window git coordination: worktrees, claims, file-level collision detection"
   homepage "https://github.com/eharriett0/wt"
-  url "https://github.com/eharriett0/wt/archive/refs/tags/v0.1.46.tar.gz"
-  sha256 "42fde26678acff55a0ca91037df3d93a26f207f5871c75d9690c0c7ab09c71d2"
+  url "https://github.com/eharriett0/wt/archive/refs/tags/v0.1.47.tar.gz"
+  sha256 "e7f39388ea6e7b12fa34bd44e0ec7776aeadf47332c2359283cd6b83c8faf850"
   license "MIT"
   head "https://github.com/eharriett0/wt.git", branch: "main"
 
